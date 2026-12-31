@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Spellweaver: two gesture-based spellcasting experiments inspired by the five elements.">
+<title>Spellweaver · 结印</title>
+<style>
+:root{color-scheme:dark;--ink:#efe9d9;--muted:#b8b7aa;--gold:#c4aa70;--line:#6c635044}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;color:var(--ink);background:radial-gradient(ellipse at 50% 4%,#414744 0%,#272d2c 45%,#161b1b 100%);font-family:Georgia,"Noto Serif SC","Songti SC",serif;line-height:1.55}
+main{max-width:1050px;margin:0 auto;padding:70px 32px 42px}.mast{text-align:center;max-width:760px;margin:0 auto 44px}.mark{display:inline-flex;align-items:center;justify-content:center;color:#e5cf9f;border:1px solid var(--gold);width:70px;height:70px;font-size:35px;line-height:1;transform:rotate(-4deg);box-shadow:inset 0 0 0 5px #232a29,inset 0 0 0 6px #a18a5a}h1{font-weight:400;font-size:clamp(3rem,8vw,5.5rem);line-height:.98;letter-spacing:-.045em;margin:24px 0 8px}.subtitle{font-size:1.25rem;letter-spacing:.32em;color:var(--gold);margin:0 0 20px}.intro{font-size:1.125rem;color:var(--muted);max-width:590px;margin:0 auto}.modes{display:grid;grid-template-columns:1fr 1fr;gap:22px}.mode{border:1px solid #8576558a;background:#171e1dd9;display:flex;flex-direction:column;min-width:0;transition:background .2s,border-color .2s;text-decoration:none;color:inherit;position:relative;overflow:hidden;padding:30px 30px 24px}.mode:hover,.mode:focus-visible{border-color:#dbc28a;background:#242e2c;outline:2px solid var(--gold);outline-offset:3px}.mode:before{content:"";display:block;width:42px;border-top:2px solid var(--gold);margin-bottom:22px}.mode.flow{background:#24201ddb}.mode.flow:hover,.mode.flow:focus-visible{background:#332924}.label{font-size:.92rem;color:var(--gold);letter-spacing:.09em}.mode h2{font-weight:400;font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:-.03em;line-height:1.12;margin:6px 0 3px}.cn{font-size:1.1rem;color:#dbcbad;letter-spacing:.17em;margin:0 0 18px}.mode p{font-size:1.05rem;color:#d2d0c5;margin:0 0 23px}.action{margin-top:auto;display:block;padding:14px 0 0;border-top:1px solid #a08d5d66;font-weight:600;color:#e5cf9f;font-family:system-ui,sans-serif;font-size:.98rem}.elements{display:flex;justify-content:center;align-items:center;gap:0;margin:30px 0 24px;color:#d0c8b6}.elements span{display:flex;justify-content:center;align-items:center;width:42px;height:42px;border:1px solid #b3a78466;border-radius:50%;font-size:1.25rem}.elements i{width:22px;border-top:1px solid #b3a78466}.instruction{max-width:750px;margin:0 auto;text-align:center;font: .92rem/1.7 system-ui,sans-serif;color:var(--muted)}footer{margin-top:35px;text-align:center;font: .85rem/1.5 system-ui,sans-serif;color:#a6a598}footer a{color:var(--gold);text-underline-offset:3px}@media(max-width:650px){main{padding:40px 19px 30px}.mast{margin-bottom:32px}.modes{grid-template-columns:1fr;gap:16px}.mode{padding:24px}.intro{font-size:1rem}.elements i{width:15px}.elements span{width:35px;height:35px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <header class="mast">
+    <div class="mark" aria-hidden="true">印</div>
+    <h1>Spellweaver</h1>
+    <p class="subtitle" lang="zh-CN">结印</p>
+    <p class="intro">Who needs a wand when magic lies in your fingertips? Master the five elements and turn your own movements into spells.</p>
+  </header>
+  <section class="modes" aria-label="Choose a spellcasting mode">
+    <a class="mode" href="./five-elements.html">
+      <span class="label">SEQUENCE CASTING</span>
+      <h2>Five Elements</h2>
+      <div class="cn" lang="zh-CN">五行法诀</div>
+      <p>Learn distinct hand seals, hold them briefly, and complete a spell sequence within the time limit. Chain the five elements to build your cultivation.</p>
+      <span class="action">Enter Five Elements</span>
+    </a>
+    <a class="mode flow" href="./flow-casting.html">
+      <span class="label">CONTINUOUS CASTING</span>
+      <h2>Flow Casting</h2>
+      <div class="cn" lang="zh-CN">流式施法</div>
+      <p>Gather energy, let your hands flow through seals, and release the accumulated spell. Follow animated demonstrations to learn the movements.</p>
+      <span class="action">Enter Flow Casting</span>
+    </a>
+  </section>
+  <div class="elements" aria-label="The five elements in their generating cycle"><span lang="zh-CN" title="Wood">木</span><i></i><span lang="zh-CN" title="Fire">火</span><i></i><span lang="zh-CN" title="Earth">土</span><i></i><span lang="zh-CN" title="Metal">金</span><i></i><span lang="zh-CN" title="Water">水</span></div>
+  <p class="instruction">Both modes use your webcam for gesture recognition, with keyboard and on-screen controls as alternatives. The original game interfaces are in Chinese. Camera mode requires a supported browser, HTTPS or localhost, camera permission, and internet access to load the hand-tracking library and model.</p>
+  <footer>Created by Helen (Hengxuan) Zhou · Independent AI-assisted prototypes · 2026</footer>
+</main>
+</body>
+</html>
